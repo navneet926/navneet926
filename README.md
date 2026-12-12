@@ -25,6 +25,7 @@ I am a **Bachelor of Technology (B.Tech) graduate** focused on building reliable
 ## 🚀 Featured Projects
 
 ### 1. [AirCanvas Studio](https://github.com/navneet926/AirCanvas) — *Real-Time Computer Vision Drawing Studio*
+[![CI](https://github.com/navneet926/AirCanvas/actions/workflows/ci.yml/badge.svg)](https://github.com/navneet926/AirCanvas/actions/workflows/ci.yml)
 `Python` · `OpenCV` · `MediaPipe` · `NumPy` · `GitHub Actions`
 
 A touchless, gesture-controlled AR & whiteboard drawing studio built with a modular `src/air_canvas/` package architecture:
